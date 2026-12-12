@@ -41,22 +41,6 @@
 
 ---
 
-### `$ cat projeto-em-destaque.md`
-
-#### [Sistema Leads MVP](https://github.com/mari-brene/sistema-leads-mvp)
-CRM multi-clientes para prospecção e atendimento via WhatsApp.
-
-- Kanban de leads, caixa de entrada em 3 colunas e importação/exportação de CSV
-- Isolamento entre clientes com papéis (admin da agência, gestor, atendente)
-- Busca de empresas via OpenStreetMap
-- Autoresponder e prospecção assistida com IA (Groq / Gemini)
-- Integração com Google Agenda para agendamento e lembretes
-- Agendador com GitHub Actions + deploy contínuo na Vercel
-
-`Next.js` `Supabase` `PostgreSQL` `Vercel` `GitHub Actions` `IA generativa`
-
----
-
 ### `$ ./estatisticas.sh`
 
 <p align="center">
