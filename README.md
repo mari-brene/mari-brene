@@ -24,6 +24,7 @@
 - Técnica em **Eletrônica** (2019)
 - Em busca da minha primeira oportunidade como **Desenvolvedora Júnior**
 - Atualmente construindo um **CRM multi-clientes** com Next.js, Supabase e IA
+- Criadora no **Fortnite (UEFN)**, desenvolvendo ilhas e mecânicas em **Verse**
 
 ---
 
