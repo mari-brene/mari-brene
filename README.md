@@ -30,14 +30,15 @@
 
 ### `$ ls ~/stack`
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=android,arduino,c,cpp,cs,css,dart,firebase,flutter,git,github,html,java,js,ts,linux,lua,mysql,php,unity,ubuntu,unreal,vscode,windows,figma,react,nextjs,nodejs,supabase,postgres,vercel,githubactions&perline=10" alt="Tecnologias">
-  </a>
-  <br><br>
-  <a href="https://www.fortnite.com/@mari-brene"><img height="40" src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=fortnite&logoColor=white&logoSize=auto" alt="Fortnite (UEFN)" title="Fortnite (UEFN)"></a>
-  <a href="https://www.fortnite.com/@mari-brene"><img height="40" src="https://img.shields.io/badge/Verse-242938?style=for-the-badge" alt="Verse" title="Verse (UEFN)"></a>
-</p>
+<table align="center">
+  <tr><td align="right"><code>web</code></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs" alt="web"></td></tr>
+  <tr><td align="right"><code>mobile</code></td><td><img src="https://skillicons.dev/icons?i=flutter,dart,android" alt="mobile"></td></tr>
+  <tr><td align="right"><code>dados</code></td><td><img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,firebase" alt="dados"></td></tr>
+  <tr><td align="right"><code>linguagens</code></td><td><img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,php,lua" alt="linguagens"></td></tr>
+  <tr><td align="right"><code>jogos e hardware</code></td><td><img src="https://skillicons.dev/icons?i=unity,unreal,arduino" alt="jogos e hardware"> <a href="https://www.fortnite.com/@mari-brene"><img height="48" src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=fortnite&logoColor=white&logoSize=auto" alt="Fortnite (UEFN)" title="Fortnite (UEFN)"></a> <a href="https://www.fortnite.com/@mari-brene"><img height="48" src="https://img.shields.io/badge/Verse-242938?style=for-the-badge" alt="Verse" title="Verse (UEFN)"></a></td></tr>
+  <tr><td align="right"><code>ferramentas</code></td><td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,vscode,figma" alt="ferramentas"></td></tr>
+  <tr><td align="right"><code>sistemas</code></td><td><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="sistemas"></td></tr>
+</table>
 
 ---
 
