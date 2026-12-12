@@ -24,7 +24,7 @@
 - Formada em **Análise e Desenvolvimento de Sistemas** (2025)
 - Técnica em **Eletrônica** (2019)
 - Em busca da minha primeira oportunidade como **Desenvolvedora Júnior**
-- Criadora no **Fortnite (UEFN)**, desenvolvendo ilhas e mecânicas em **Verse**
+- Criadora no **[Fortnite (UEFN)](https://www.fortnite.com/@mari-brene)**, desenvolvendo ilhas e mecânicas em **Verse**
 
 ---
 
@@ -35,8 +35,8 @@
     <img src="https://skillicons.dev/icons?i=android,arduino,c,cpp,cs,css,dart,firebase,flutter,git,github,html,java,js,ts,linux,lua,mysql,php,unity,ubuntu,unreal,vscode,windows,figma,react,nextjs,nodejs,supabase,postgres,vercel,githubactions&perline=10" alt="Tecnologias">
   </a>
   <br><br>
-  <img height="40" src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=fortnite&logoColor=white&logoSize=auto" alt="Fortnite (UEFN)" title="Fortnite (UEFN)">
-  <img height="40" src="https://img.shields.io/badge/Verse-242938?style=for-the-badge" alt="Verse" title="Verse (UEFN)">
+  <a href="https://www.fortnite.com/@mari-brene"><img height="40" src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=fortnite&logoColor=white&logoSize=auto" alt="Fortnite (UEFN)" title="Fortnite (UEFN)"></a>
+  <a href="https://www.fortnite.com/@mari-brene"><img height="40" src="https://img.shields.io/badge/Verse-242938?style=for-the-badge" alt="Verse" title="Verse (UEFN)"></a>
 </p>
 
 ---
