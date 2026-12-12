@@ -33,6 +33,8 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=android,arduino,c,cpp,cs,css,dart,firebase,flutter,git,github,html,java,js,ts,linux,lua,mysql,php,unity,ubuntu,unreal,vscode,windows,figma,react,nextjs,nodejs,supabase,postgres,vercel,githubactions&perline=10" alt="Tecnologias">
   </a>
+  <br><br>
+  <img src="https://img.shields.io/badge/Fortnite%20Creator-UEFN%20%C2%B7%20Verse-242938?style=for-the-badge&logo=fortnite&logoColor=white&labelColor=242938" alt="Criadora no Fortnite (UEFN)">
 </p>
 
 ---
